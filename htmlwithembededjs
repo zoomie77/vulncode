@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+</head>
+<body>
+  <h2>Login</h2>
+  <form action="/login" method="GET">
+    <label>Username:</label>
+    <input type="text" name="username" /><br/>
+    <label>Password:</label>
+    <input type="text" name="password" /><br/>
+    <input type="submit" value="Login" />
+  </form>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const msg = params.get("message");
+    if (msg) {
+      document.write("<p>Status: " + msg + "</p>");
+    }
+  </script>
+</body>
+</html>
